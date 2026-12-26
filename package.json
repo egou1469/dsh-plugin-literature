@@ -1,0 +1,53 @@
+{
+  "name": "dsh-plugin-literature",
+  "version": "1.5.1",
+  "description": "科研文献工作台：AI 条件冲突拦截、追问与同义补检校验",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json",
+    ".": "./index.js",
+    "./client": "./client.js"
+  },
+  "files": [
+    "index.js",
+    "literature.js",
+    "xlsx.js",
+    "cordis.patch.yml",
+    "README.md",
+    "locale/*.json",
+    "icon.svg",
+    "client.js",
+    "workspace.js",
+    "browser-entry.source.js",
+    "search-plus.js",
+    "publishers.js",
+    "model-assist.js",
+    "intent.js",
+    "jif.js",
+    "screen.js",
+    "followup.js",
+    "tool-bridge.js",
+    "graph.js",
+    "publisher-direct.js",
+    "dedupe.js",
+    "citations.js",
+    "language.js",
+    "nature-journals.js"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  },
+  "icon": "./icon.svg"
+}
